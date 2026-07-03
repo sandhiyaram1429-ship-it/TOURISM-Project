@@ -1,0 +1,58 @@
+body{
+    font-family: Arial;
+    background-color: lightblue;
+}
+
+h1{
+    text-align: center;
+    color: darkblue;
+}
+
+nav{
+    text-align: center;
+}
+
+nav a{
+    text-decoration: none;
+    margin: 15px;
+    color: blue;
+}
+
+h2{
+    text-align: center;
+}
+
+p{
+    text-align: center;
+}
+
+img{
+    display: block;
+    margin: auto;
+}
+
+.card{
+    width: 250px;
+    border: 1px solid black;
+    text-align: center;
+    display: inline-block;
+    margin: 15px;
+    padding: 10px;
+    background-color: white;
+}
+
+form{
+    width: 300px;
+    margin: auto;
+}
+
+input,select{
+    width: 100%;
+    margin: 5px;
+    padding: 5px;
+}
+
+footer{
+    text-align: center;
+    margin-top: 20px;
+}
